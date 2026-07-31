@@ -1,0 +1,17 @@
+{
+  "name": "English Class Brothers",
+  "short_name": "ECB",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0d0621",
+  "theme_color": "#0d0621",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://i.ibb.co/99vBFngn/file-000000000368722f8a54a1696346787e.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
